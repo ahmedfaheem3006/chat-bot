@@ -1,146 +1,85 @@
 {
     "appconfig": {
-        "headless": true,
-        "isGroupReply": false,
+        "headless": false,
+        "isGroupReply": true,
         "webhook": "",
-        "downloadMedia": true,
-        "replyOnMedia": true,
-        "replyUnreadMsg": false,
+        "downloadMedia": false,
+        "replyOnMedia": false,
+        "replyUnreadMsg": true,
         "CustomInjectionFolder": "",
-        "quoteMessageInReply": false,
+        "quoteMessageInReply": true,
         "server": {
             "port": 8080,
-            "username": "admin",
-            "password": "admin"
+            "username": "roshdy",
+            "password": "roshdy2024"
         }
     },
     "bot": [
         {
-            "contains": [
-                "audio"
+            "contains": [],
+            "exact": [
+                "مرحبا",
+                "هاي",
+                "السلام عليكم",
+                "السلام",
+                "hello",
+                "hi",
+                "اهلا",
+                "اهلاً"
             ],
-            "exact": [],
-            "response": "Sending audio",
-            "file": [
-                "./mediaToBeSent/file_example_MP3_700KB.mp3",
-                "./mediaToBeSent/file_example_MP3_1MG.mp3"
-            ]
-        },
-        {
-            "contains": [
-                "github"
-            ],
-            "exact": [],
-            "response": "Sending images",
-            "file": [
-                "./mediaToBeSent/github.png",
-                "./mediaToBeSent/github-two.png"
-            ]
-        },
-        {
-            "contains": [
-                "bill","order"
-            ],
-            "exact": [],
-            "response": "Please wait",
-            "file": [
-            ],
-            "webhook":""
+            "response": "🏗️ أهلاً وسهلاً بك في Roshdy Group!\n\nنقدم لكم أفضل خدمات التشطيبات والديكورات\n\nاختر ما تريد معرفته:\n\n1️⃣ 🏠 الأسعار والأنواع\n2️⃣ 📞 وسائل التواصل\n3️⃣ 📍 عنواننا\n4️⃣ 🎁 العروض الحالية\n5️⃣ 🛠️ خدماتنا\n6️⃣ 📋 حجز معاينة\n\nاكتب رقم الخيار المطلوب 👆",
+            "afterSeconds": 1
         },
         {
             "contains": [],
-            "exact": [
-                "hi"
-            ],
-            "response": "{hello|howdy}",
-            "webhook": ""
+            "exact": ["1"],
+            "response": "💰 **أسعار التشطيبات:**\n\n• 🏠 تشطيب عادي: 1,200 جنيه/م²\n• ⭐ تشطيب متوسط: 1,500 جنيه/م²\n• 💎 تشطيب لوكس: 1,800 جنيه/م²\n• 👑 تشطيب سوبر لوكس: 2,500 جنيه/م²\n\n📞 للاستفسار: 01220068743"
         },
         {
             "contains": [],
-            "exact": [
-                "hello"
-            ],
-            "response": "hi",
-            "afterSeconds": 3
+            "exact": ["2"],
+            "response": "📞 **وسائل التواصل:**\n\n💬 واتساب: 01220068743\n📱 موبايل: 01220068743\n📧 إيميل: info@roshdy.com\n\n⏰ أوقات العمل: 9 صباحاً - 6 مساءً"
         },
         {
             "contains": [],
-            "exact": [
-                "hiee"
-            ],
-            "response": "hi"
+            "exact": ["3"],
+            "response": "📍 **عنواننا:**\n\n🏢 مدينة نصر - شارع مكرم عبيد\n📌 برج الأطلس - الدور 10\n\n🗺️ متاح الوصول بسهولة من جميع المحاور"
         },
         {
             "contains": [],
-            "exact": [
-                "hey"
-            ],
-            "response": "hi"
+            "exact": ["4"],
+            "response": "🎁 **العروض الحالية:**\n\n✨ خصم 20% على جميع أنواع التشطيبات\n🏠 معاينة مجانية بدون رسوم\n💳 تقسيط حتى 18 شهر بدون فوائد\n🎨 تصميم داخلي مجاني\n\n📞 للحجز: 01220068743"
+        },
+        {
+            "contains": [],
+            "exact": ["5"],
+            "response": "🛠️ **خدماتنا المتكاملة:**\n\n✅ تشطيبات كاملة\n✅ تصميمات معمارية\n✅ ديكورات داخلية\n✅ أعمال الدهانات\n✅ تركيب أرضيات\n✅ صيانة دورية\n✅ استشارات مجانية"
+        },
+        {
+            "contains": [],
+            "exact": ["6"],
+            "response": "📋 **حجز معاينة مجانية:**\n\nلحجز معاينة مجانية، أرسل:\n\n👤 الاسم الكامل\n📞 رقم الهاتف\n📍 العنوان\n📏 المساحة\n\nأو اتصل مباشرة: 01220068743"
         },
         {
             "contains": [
-                "michhami",
-                "dukkadam"
+                "شكرا",
+                "thank you",
+                "thanks",
+                "متشكر"
             ],
             "exact": [],
-            "response": "Michhami Dukkadam 🙏"
-        },
-        {
-            "contains": [
-                "happy",
-                "birthday",
-                "bday"
-            ],
-            "exact": [],
-            "response": "Thank you"
-        },
-        {
-            "contains": [],
-            "exact": [
-                "how are you"
-            ],
-            "response": "I am {good {thanks| thank you}|great}. How about you?"
-        },
-        {
-            "contains": [],
-            "exact": [
-                "hbd"
-            ],
-            "response": "Thank you"
-        },
-        {
-            "contains": [
-                "શુભકામના",
-                "જન્મદિન"
-            ],
-            "exact": [],
-            "response": "આભાર 🙏"
-        },
-        {
-            "contains": [
-                "janmdin",
-                "hardik",
-                "shubhkaamna"
-            ],
-            "exact": [],
-            "response": "aabhar 🙏"
-        },
-        {
-            "contains": [],
-            "exact": [
-                "variables"
-            ],
-            "response": "this is sample of variables:\nHey [#name] 👋, [#greetings]. \nThis is your phone number, [#phoneNumber]"
+            "response": "العفو! 🙏\nيسعدنا خدمتك دايماً\n\nلأي استفسار، نحن هنا لمساعدتك 🌟"
         }
     ],
     "blocked": [],
     "allowed": [],
-    "noMatch": "{🤔|🤷‍♂️}",
+    "noMatch": "عذراً لم أفهم طلبك 🤔\n\nاكتب 'مرحبا' للعودة للقائمة الرئيسية\nأو اتصل بنا مباشرة: 01220068743\n\nشكراً لتفهمك 🌟",
     "smartreply": {
         "suggestions": [
-            "Hello",
-            "Welcome to my store !!",
-            "Thanks for reaching out 🙏"
+            "الأسعار",
+            "التواصل",
+            "العروض",
+            "خدماتنا"
         ],
         "clicktosend": true
     }
